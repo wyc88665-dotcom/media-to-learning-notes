@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video to Learning Notes"
+  short_description: "Create dense notes from media"
+  default_prompt: "Process this video, audio, subtitle, or transcript into a high-density learning note."
